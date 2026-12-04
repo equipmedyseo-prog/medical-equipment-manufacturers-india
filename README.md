@@ -1,6 +1,6 @@
 **EquipMedy.com Targets India's Tier 2 and Tier 3 Healthcare Markets with Integrated MedTech Procurement Model**
 
-India's growing healthcare infrastructure in Tier 2 and Tier 3 cities is creating new opportunities for medical equipment manufacturers. [EquipMedy.com]([url](https://www.equipmedy.com/)) is strengthening its role as a MedTech procurement and distribution platform designed to help OEMs reach these emerging markets.
+India's growing healthcare infrastructure in Tier 2 and Tier 3 cities is creating new opportunities for medical equipment manufacturers. [EquipMedy.com]([https://www.equipmedy.com/]) is strengthening its role as a MedTech procurement and distribution platform designed to help OEMs reach these emerging markets.
 
 For many medical device manufacturers, expanding beyond major metros requires significant investment in field teams, distributors, demand generation and customer support. EquipMedy's model combines digital procurement with on-ground sales execution to create a broader market-access platform.
 
